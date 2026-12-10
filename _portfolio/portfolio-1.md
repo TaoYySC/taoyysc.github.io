@@ -1,6 +1,6 @@
 ---
 title: "PhosLoc-Transport"
-excerpt: "A direction-aware framework links transcription factor phosphosites to localization and transcriptional output.<br/><img src='/images/phosloc-transport-fig1.jpg' alt='PhosLoc-Transport overview figure'>"
+excerpt: "A direction-aware framework for mapping phosphorylation-dependent transcription factor localization.<br/><img src='/images/phosloc-transport-fig1.jpg' alt='PhosLoc-Transport overview figure'>"
 collection: portfolio
 header:
   teaser: phosloc-transport-fig1.jpg
@@ -35,8 +35,27 @@ The framework combines sequence-based and structure-aware machine learning to co
 - Achieved AUROC of 0.827 on a filtered held-out benchmark
 - Integrated CPTAC phosphoproteomic, proteomic, and RNA-seq data for downstream validation
 
-## Associated work
+## Associated manuscripts
 
-Associated manuscript: *A direction-aware framework links transcription factor phosphosites to localization and transcriptional output*.
+**Direction-aware mapping of phosphorylation-dependent transcription factor localization**<br>
+**Authors:** Tao Yang, Yiqi Li, Kailin Tang, Menghuan Zhang*<br>
+**Journal:** *Molecular & Cellular Proteomics (MCP)*<br>
+**Status:** Under review
+
+This manuscript describes the direction-aware framework implemented in PhosLoc-Transport. A public paper or preprint link is not available yet while the manuscript is under review.
+
+### A standardized multi-species lysine lactylome for leakage-aware benchmarking of lactylation site predictors
+
+**Authors:** Yiqi Li, Yueyao Wu, Yizhi Zhang, Tao Yang, Kailin Tang, Jing Zhang*, Menghuan Zhang*<br>
+**Journal:** *Genomics, Proteomics & Bioinformatics (GPB)*<br>
+**Status:** Under review
+
+### Cancer mutations perturb phosphosite-centered degradation signals to reshape tumor protein abundance
+
+**Authors:** Yizhi Zhang, Jin Lin, Xu Chen, Tao Yang, Yiqi Li, Jing Zhang*, Menghuan Zhang*<br>
+**Journal:** *Genomics, Proteomics & Bioinformatics (GPB)*<br>
+**Status:** Under review
+
+Public paper or preprint links for these manuscripts are not available yet. Links will be added when available.
 
 Processed data and model artifacts are available on [Zenodo (DOI: 10.5281/zenodo.21064685)](https://doi.org/10.5281/zenodo.21064685).
