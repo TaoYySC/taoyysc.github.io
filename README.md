@@ -28,19 +28,19 @@ A direction-aware framework for mapping phosphorylation-dependent transcription 
 
 **Direction-aware mapping of phosphorylation-dependent transcription factor localization**  
 Tao Yang, Yiqi Li, Kailin Tang, Menghuan Zhang*  
-Submitted to *Molecular & Cellular Proteomics (MCP)*; **status: under review**.
+*Molecular & Cellular Proteomics (MCP)* — **IF: 6.3**.
 
 The manuscript is not publicly available yet. A publication or preprint link will be added when available.
 
 #### A standardized multi-species lysine lactylome for leakage-aware benchmarking of lactylation site predictors
 
 Yiqi Li, Yueyao Wu, Yizhi Zhang, Tao Yang, Kailin Tang, Jing Zhang*, Menghuan Zhang*  
-Submitted to *Genomics, Proteomics & Bioinformatics (GPB)*; **status: under review**.
+*Genomics, Proteomics & Bioinformatics (GPB)* — **IF: 7.2**.
 
 #### Cancer mutations perturb phosphosite-centered degradation signals to reshape tumor protein abundance
 
 Yizhi Zhang, Jin Lin, Xu Chen, Tao Yang, Yiqi Li, Jing Zhang*, Menghuan Zhang*  
-Submitted to *Genomics, Proteomics & Bioinformatics (GPB)*; **status: under review**.
+*Genomics, Proteomics & Bioinformatics (GPB)* — **IF: 7.2**.
 
 Public paper or preprint links for these manuscripts are not available yet. Links will be added when available.
 
