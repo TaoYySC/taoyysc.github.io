@@ -39,19 +39,19 @@ The framework combines sequence-based and structure-aware machine learning to co
 
 **Direction-aware mapping of phosphorylation-dependent transcription factor localization**<br>
 **Authors:** Tao Yang, Yiqi Li, Kailin Tang, Menghuan Zhang*<br>
-**Journal:** *Molecular & Cellular Proteomics (MCP)* — **IF: 6.3**
+**Journal:** *Molecular & Cellular Proteomics* — **IF: 6.3**
 
 This manuscript describes the direction-aware framework implemented in PhosLoc-Transport. A public paper or preprint link is not available yet.
 
 ### A standardized multi-species lysine lactylome for leakage-aware benchmarking of lactylation site predictors
 
 **Authors:** Yiqi Li, Yueyao Wu, Yizhi Zhang, Tao Yang, Kailin Tang, Jing Zhang*, Menghuan Zhang*<br>
-**Journal:** *Genomics, Proteomics & Bioinformatics (GPB)* — **IF: 7.2**
+**Journal:** *Genomics, Proteomics & Bioinformatics* — **IF: 7.2**
 
 ### Cancer mutations perturb phosphosite-centered degradation signals to reshape tumor protein abundance
 
 **Authors:** Yizhi Zhang, Jin Lin, Xu Chen, Tao Yang, Yiqi Li, Jing Zhang*, Menghuan Zhang*<br>
-**Journal:** *Genomics, Proteomics & Bioinformatics (GPB)* — **IF: 7.2**
+**Journal:** *Genomics, Proteomics & Bioinformatics* — **IF: 7.2**
 
 Public paper or preprint links for these manuscripts are not available yet. Links will be added when available.
 
