@@ -1,58 +1,47 @@
 ---
 permalink: /
-title: "About Me"
+title: "Home"
 author_profile: true
 redirect_from: 
   - /about/
   - /about.html
 ---
 
-I am Tao Yang, a master's student in Bioinformatics at Tongji University, Shanghai, China. I work in the [Zhang Lab](https://zhanglab.tongji.edu.cn/), School of Life Sciences and Technology, under the joint supervision of **Prof. Menghuan Zhang** and **Prof. Yong Zhang**. I received my B.S. degree in Computer Science and Technology from Shanghai Ocean University in 2024.
+## About Me
 
-My research focuses on computational biology, with an emphasis on functional phosphorylation site prediction, protein localization, and transcription factor regulation. I am particularly interested in developing machine learning methods that integrate protein sequence, structural, and multi-omics information to study how post-translational modifications contribute to biological regulation.
+I am Tao Yang, with a background in computer science and bioinformatics. I am currently pursuing an M.S. in Bioinformatics at Tongji University. My work applies machine learning to protein regulation, integrating sequence, structural, and multi-omics data.
 
-## Research Summary
+## Research and Professional Interests
 
-I am currently developing **[PhosLoc Transport](https://github.com/TaoYySC/phosloc-transport)**, a computational framework for predicting phosphorylation sites associated with transcription factor nuclear-cytoplasmic localization regulation.
+- Computational biology and proteomics
+- Protein phosphorylation, localization, and transcription factor regulation
+- Machine learning for protein sequence, structure, and cancer multi-omics analysis
 
-The project focuses on two related questions: whether a transcription factor phosphosite is likely to be involved in localization regulation, and whether the site is more likely to be associated with nuclear accumulation or cytoplasmic redistribution. The framework combines protein language model representations, structure-derived features, supervised learning, and cancer multi-omics analysis to connect phosphosite-level predictions with downstream regulatory effects.
+## Selected Projects
 
-More details are available on the [Projects](/projects/) page and in the [GitHub repository](https://github.com/TaoYySC/phosloc-transport).
+**[PhosLoc-Transport]({{ '/projects/portfolio-1/' | relative_url }})**: A computational framework for identifying transcription factor phosphosites associated with localization regulation and predicting the direction of localization changes.
 
-## Background
-
-My undergraduate training in Computer Science provided a foundation in programming, algorithm design, and machine learning. In my current research, I aim to apply these computational skills to biological questions involving protein regulation, post-translational modifications, and disease-related molecular mechanisms.
-
-## Research Interests
-
-- Functional phosphorylation site prediction
-- Protein localization and nuclear-cytoplasmic transport
-- Transcription factor regulation
-- Post-translational modification analysis
-- Protein language models and structural bioinformatics
-- Cancer multi-omics analysis
+See [Projects]({{ '/projects/' | relative_url }}) for methods and resources, and [Publications]({{ '/publications/' | relative_url }}) for manuscripts.
 
 ## Technical Skills
 
-- **Programming and tools:** Python, Linux, Git, Conda, pandas, NumPy, scikit-learn, Matplotlib
-- **Machine learning and bioinformatics modeling:** PyTorch, PyTorch Geometric, XGBoost, protein language model features, graph neural networks, feature engineering, cross validation, model evaluation
+| Category | Skills |
+| --- | --- |
+| Programming | Python |
+| Data Analysis | pandas, NumPy, Matplotlib, feature engineering |
+| Machine Learning | scikit-learn, XGBoost, PyTorch, PyTorch Geometric, graph neural networks, cross-validation and model evaluation |
+| Bioinformatics | Protein language model features, structural features, phosphoproteomic and cancer multi-omics analysis |
+| Development Tools | Linux, Git, Conda |
 
 ## Education
 
-**M.S. in Bioinformatics**  
-Tongji University, 2024 to present  
-Zhang Lab, School of Life Sciences and Technology  
-Supervisors: Prof. Menghuan Zhang and Prof. Yong Zhang
+**Tongji University**<br>
+M.S. in Bioinformatics, 2024–present
 
-**B.S. in Computer Science and Technology**  
-Shanghai Ocean University, 2020 to 2024
-
-## News
-
-- 2024.09: Started my M.S. study in Bioinformatics at Tongji University and joined the Zhang Lab.
-- 2024.06: Received my B.S. degree in Computer Science and Technology from Shanghai Ocean University.
+**Shanghai Ocean University**<br>
+B.S. in Computer Science and Technology, 2020–2024
 
 ## Contact
 
-Email: [taoyysc@gmail.com](mailto:taoyysc@gmail.com)  
+Email: [taoyysc@gmail.com](mailto:taoyysc@gmail.com)<br>
 GitHub: [TaoYySC](https://github.com/TaoYySC)

@@ -1,6 +1,6 @@
-# Tao Yang's Academic Homepage
+# Tao Yang's Personal Website
 
-This repository hosts my personal academic homepage built with Jekyll and GitHub Pages.
+This repository hosts my personal website built with Jekyll and GitHub Pages.
 
 Website: [https://taoyysc.cn](https://taoyysc.cn)
 
@@ -10,8 +10,9 @@ I am Tao Yang, an M.S. student in Bioinformatics at Tongji University. My resear
 
 ## Website Sections
 
-- About
+- Home
 - Projects
+- Publications
 - CV
 
 ## Main Project
@@ -22,27 +23,15 @@ A direction-aware framework for mapping phosphorylation-dependent transcription 
 
 - Project page: [https://taoyysc.cn/projects/](https://taoyysc.cn/projects/)
 - GitHub repository: [https://github.com/TaoYySC/phosloc-transport](https://github.com/TaoYySC/phosloc-transport)
-- Data and model artifacts: [Zenodo DOI: 10.5281/zenodo.21064685](https://doi.org/10.5281/zenodo.21064685)
+- Data and model artifacts: [Zenodo DOI: 10.5281/zenodo.23262124](https://doi.org/10.5281/zenodo.23262124)
 
-### Associated manuscripts
+## Content Maintenance
 
-**Direction-aware mapping of phosphorylation-dependent transcription factor localization**  
-Tao Yang, Yiqi Li, Kailin Tang, Menghuan Zhang*  
-*Molecular & Cellular Proteomics* — **IF: 6.3**.
+Manuscript titles, author lists, and statuses are maintained in `_publications/`. Submission venues are not displayed for unpublished manuscripts. Publication years are added only when confirmed; date-like filenames are identifiers, not publication dates.
 
-The manuscript is not publicly available yet. A publication or preprint link will be added when available.
+Project descriptions are maintained in `_portfolio/`. The homepage provides short introductions rather than duplicating project details.
 
-#### A standardized multi-species lysine lactylome for leakage-aware benchmarking of lactylation site predictors
-
-Yiqi Li, Yueyao Wu, Yizhi Zhang, Tao Yang, Kailin Tang, Jing Zhang*, Menghuan Zhang*  
-*Genomics, Proteomics & Bioinformatics* — **IF: 7.2**.
-
-#### Cancer mutations perturb phosphosite-centered degradation signals to reshape tumor protein abundance
-
-Yizhi Zhang, Jin Lin, Xu Chen, Tao Yang, Yiqi Li, Jing Zhang*, Menghuan Zhang*  
-*Genomics, Proteomics & Bioinformatics* — **IF: 7.2**.
-
-Public paper or preprint links for these manuscripts are not available yet. Links will be added when available.
+The footer shows the site build date, not a content revision date. The CV page and PDF are maintained separately.
 
 ## Acknowledgement
 

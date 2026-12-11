@@ -9,10 +9,10 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Tao Yang | Academic Homepage"
+title                    : "Tao Yang | Personal Website"
 title_separator          : "-"
 name                     : &name "Tao Yang"
-description              : &description "Tao Yang's academic homepage. M.S. student in Bioinformatics at Tongji University, working on phosphorylation site prediction, protein localization, and computational biology."
+description              : &description "Tao Yang's personal website: background, skills, projects, and manuscripts in computational biology, bioinformatics, and machine learning."
 url                      : https://taoyysc.cn
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "TaoYySC/taoyysc.github.io"
@@ -25,9 +25,9 @@ author:
   avatar           : "tao-avatar.jpg"
   name             : "Tao Yang"
   pronouns         : # example: "she/her"  
-  bio              : "M.S. student in Bioinformatics at Tongji University."
-  location         : "Shanghai, China"
-  employer         : "Tongji University"
+  bio              : "Computational biology, bioinformatics, and machine learning."
+  location         :
+  employer         :
   uri              : # URL
   email            : "taoyysc@gmail.com" 
 
@@ -153,7 +153,7 @@ social:
 
 # Analytics
 analytics:
-  provider               :  "false" # false (default), "google", "google-universal", "google-analytics-4", "custom"
+  provider               : false # false (default), "google", "google-universal", "google-analytics-4", "custom"
   google:
     tracking_id          :
 
@@ -190,6 +190,12 @@ exclude:
   - README
   - tmp
   - vendor
+  - markdown_generator
+  - scripts
+  - talkmap
+  - "*.ipynb"
+  - talkmap.py
+  - docker-compose.yaml
 keep_files:
   - .git
   - .svn

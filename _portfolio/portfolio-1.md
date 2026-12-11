@@ -1,58 +1,65 @@
 ---
 title: "PhosLoc-Transport"
-excerpt: "A direction-aware framework for mapping phosphorylation-dependent transcription factor localization.<br/><img src='/images/phosloc-transport-fig1.jpg' alt='PhosLoc-Transport overview figure'>"
+excerpt: "A framework for predicting phosphorylation-dependent transcription factor localization. Research areas: protein phosphorylation, machine learning, and cancer multi-omics. Status: ongoing.<br/><img src='/images/phosloc-transport-fig1.jpg' alt='PhosLoc-Transport overview figure' loading='lazy'>"
 collection: portfolio
 header:
   teaser: phosloc-transport-fig1.jpg
 ---
 
-<img src="/images/phosloc-transport-fig1.jpg" alt="PhosLoc-Transport overview figure" style="max-width: 100%; height: auto;">
+<img src="/images/phosloc-transport-fig1.jpg" alt="Overview of the PhosLoc-Transport prediction and multi-omics analysis framework" style="max-width: 100%; height: auto;">
 
 **PhosLoc-Transport** is a two-stage computational framework for prioritizing transcription factor phosphosites that may regulate nuclear transport.
 
-**GitHub:** [https://github.com/TaoYySC/phosloc-transport](https://github.com/TaoYySC/phosloc-transport)
-
 ## Overview
 
-The framework combines sequence-based and structure-aware machine learning to connect phosphorylation sites with subcellular localization changes and downstream transcriptional regulation.
+Phosphorylation can affect whether transcription factors accumulate in the nucleus or redistribute to the cytoplasm. PhosLoc-Transport addresses two questions: which phosphosites may regulate localization, and which direction of localization change they may be associated with.
+
+## Methodology
+
+The framework combines sequence-based and structure-aware machine learning with cancer multi-omics analysis.
 
 | Module | Task |
 |--------|------|
 | Localization-Regulatory Classifier | Identifies candidate localization-regulatory phosphosites |
 | Localization Direction Classifier | Predicts nuclear accumulation vs. cytoplasmic redistribution |
-| CPTAC analysis | Validates predicted nuclear accumulation-associated sites |
+| CPTAC phospho-hotspot analysis | Examines associations between localization-linked phospho-hotspots and target-gene regulation |
 
-## Key features
+The two-stage pipeline integrates local sequence, central phosphosite, and AlphaFold-derived structural features. Downstream CPTAC analysis groups sites into phospho-hotspots and examines nuclear or cytoplasmic localization associations with target-gene activation or repression using a four-arm, two-sided analysis.
 
-- Integrates local sequence, central phosphosite, and AlphaFold-derived structural features
-- Two-stage prediction pipeline for regulatory potential and localization direction
-- CPTAC-based validation against tumor multi-omics target-gene regulation
-- Reproducible training, prediction, and analysis workflows with documented run settings
+The public repository provides prediction, training, and analysis workflows with documented run settings. The companion resource TFLocPhos supports browsing predictions.
 
-## Highlights
+## Personal Contribution
+
+- Curated transcription factor phosphosites through literature review and manual validation, and assigned localization direction labels.
+- Developed the two-stage PhosLoc-Transport framework and evaluated its predictions on a filtered held-out benchmark.
+- Integrated CPTAC phosphoproteomic, proteomic, and RNA-seq data to examine associations with transcription factor target-gene expression.
+
+## Results
 
 - Built a curated benchmark of transcription factor phosphosites with localization-related evidence
 - Achieved AUROC of 0.827 on a filtered held-out benchmark
 - Integrated CPTAC phosphoproteomic, proteomic, and RNA-seq data for downstream validation
 
-## Associated manuscripts
+## Technologies
+
+Python, PyTorch, PyTorch Geometric, scikit-learn, XGBoost, protein language model representations, and AlphaFold-derived structural features.
+
+## Project Status
+
+Ongoing. The associated manuscript is under review.
+
+## Resources
+
+- [Code repository](https://github.com/TaoYySC/phosloc-transport)
+- [Processed data and model artifacts on Zenodo](https://doi.org/10.5281/zenodo.23262124)
+- [Browse predictions in TFLocPhos](https://compbio-zhanglab.org/tflocphos/)
+- [Publications]({{ '/publications/' | relative_url }})
+
+Code is available in the repository; large processed data bundles and model artifacts are distributed separately through Zenodo. Reproducing the workflows requires the corresponding data bundles and documented configurations.
+
+### Associated manuscript
 
 **Direction-aware mapping of phosphorylation-dependent transcription factor localization**<br>
-**Authors:** Tao Yang, Yiqi Li, Kailin Tang, Menghuan Zhang*<br>
-**Journal:** *Molecular & Cellular Proteomics* — **IF: 6.3**
+**Status:** Under Review
 
 This manuscript describes the direction-aware framework implemented in PhosLoc-Transport. A public paper or preprint link is not available yet.
-
-### A standardized multi-species lysine lactylome for leakage-aware benchmarking of lactylation site predictors
-
-**Authors:** Yiqi Li, Yueyao Wu, Yizhi Zhang, Tao Yang, Kailin Tang, Jing Zhang*, Menghuan Zhang*<br>
-**Journal:** *Genomics, Proteomics & Bioinformatics* — **IF: 7.2**
-
-### Cancer mutations perturb phosphosite-centered degradation signals to reshape tumor protein abundance
-
-**Authors:** Yizhi Zhang, Jin Lin, Xu Chen, Tao Yang, Yiqi Li, Jing Zhang*, Menghuan Zhang*<br>
-**Journal:** *Genomics, Proteomics & Bioinformatics* — **IF: 7.2**
-
-Public paper or preprint links for these manuscripts are not available yet. Links will be added when available.
-
-Processed data and model artifacts are available on [Zenodo (DOI: 10.5281/zenodo.21064685)](https://doi.org/10.5281/zenodo.21064685).
