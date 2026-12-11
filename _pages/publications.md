@@ -5,8 +5,6 @@ permalink: /publications/
 author_profile: true
 ---
 
-{% include base_path %}
-
 {% for post in site.publications reversed %}
-  {% include archive-single.html %}
+<p>{{ post.authors | escape | replace: 'Tao Yang', '<strong>Tao Yang</strong>' }}. {{ post.title | escape }}. <em>{{ post.venue | escape }}</em> (IF: {{ post.impact_factor | escape }}).</p>
 {% endfor %}

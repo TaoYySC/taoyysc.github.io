@@ -1,6 +1,7 @@
 ---
 title: "Direction-aware mapping of phosphorylation-dependent transcription factor localization"
 collection: publications
+authors: "Tao Yang, Yiqi Li, Kailin Tang, Menghuan Zhang*"
 venue: "Molecular & Cellular Proteomics (MCP)"
 impact_factor: "6.3"
 excerpt: "Submitted manuscript."
