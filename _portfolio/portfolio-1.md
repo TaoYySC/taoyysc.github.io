@@ -1,6 +1,6 @@
 ---
 title: "PhosLoc-Transport"
-excerpt: "A framework for predicting phosphorylation-dependent transcription factor localization. Research areas: protein phosphorylation, machine learning, and cancer multi-omics. Status: ongoing.<br/><img src='/images/phosloc-transport-fig1.jpg' alt='PhosLoc-Transport overview figure' loading='lazy'>"
+excerpt: "A framework for predicting phosphorylation-dependent transcription factor localization. Research areas: protein phosphorylation, machine learning, and cancer multi-omics.<br/><img src='/images/phosloc-transport-fig1.jpg' alt='PhosLoc-Transport overview figure' loading='lazy'>"
 collection: portfolio
 header:
   teaser: phosloc-transport-fig1.jpg
@@ -43,10 +43,6 @@ The public repository provides prediction, training, and analysis workflows with
 ## Technologies
 
 Python, PyTorch, PyTorch Geometric, scikit-learn, XGBoost, protein language model representations, and AlphaFold-derived structural features.
-
-## Project Status
-
-Ongoing. The associated manuscript is under review.
 
 ## Resources
 
