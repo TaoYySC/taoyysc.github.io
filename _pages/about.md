@@ -21,6 +21,8 @@ I am Tao Yang, with a background in computer science and bioinformatics. I am cu
 
 **[PhosLoc-Transport]({{ '/projects/portfolio-1/' | relative_url }})**: A computational framework for identifying transcription factor phosphosites associated with localization regulation and predicting the direction of localization changes.
 
+**[Phosphosite Localization Benchmark]({{ '/projects/phosphosite-localization-benchmark/' | relative_url }})**: Benchmarks ten methods for localizing phosphorylation sites in tandem mass spectra using public synthetic reference datasets and a biological phosphoproteomics dataset.
+
 See [Projects]({{ '/projects/' | relative_url }}) for methods and resources, and [Publications]({{ '/publications/' | relative_url }}) for manuscripts.
 
 ## Technical Skills
